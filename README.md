@@ -331,6 +331,7 @@ Dual-use concerns, hallucination, reproducibility, epistemic integrity, and gove
 - [AlphaProof](https://deepmind.google/discover/blog/ai-solves-imo-problems-at-silver-medal-level/) - DeepMind's IMO-level mathematical reasoning system.
 - [AlphaGeometry 2](https://deepmind.google/discover/blog/alphageometry-an-olympiad-level-ai-system-for-geometry/) - DeepMind's olympiad geometry theorem prover.
 - [Learning to Discover Interesting Mathematics](https://arxiv.org/abs/2609.28603) - Patel et al., 2026. Trains an LLM conjecturer against a proof-to-statement-length interestingness signal and grows a library of Lean-verified theorems with reduced overlap with Mathlib.
+- [Cogentic](https://arxiv.org/abs/2609.40324) - Google Research and Google DeepMind, 2026. A multi-agent prove-and-verify harness for finding proofs of open mathematical problems. Its November 2026 papers are not peer reviewed, and the Lean proofs Google describes are not yet public.
 - [DeepXDE](https://deepxde.readthedocs.io/) - Physics-informed neural networks for differential equations.
 - [torchdiffeq](https://github.com/rtqichen/torchdiffeq) - Neural ordinary differential equations in PyTorch.
 - [SciML](https://sciml.ai/) - The Julia ecosystem for scientific ML and differential equation solving.
