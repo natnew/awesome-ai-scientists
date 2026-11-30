@@ -187,6 +187,7 @@ Measuring scientific AI capabilities across reasoning, coding, and autonomous re
 - [IdeaGene-Bench](https://visionxlab.github.io/IdeasHaveGenomes/) - A benchmark for evaluating scientific lineage reasoning and lineage-grounded idea generation.
 - [REFUTE](https://huggingface.co/datasets/BGPT-OFFICIAL/refute) - Apache-2.0 benchmark for evaluating scientific critique, falsification, uncertainty calibration, overclaim detection, and evidence-grounded reasoning in LLMs.
 - [Agent4Sci](https://arxiv.org/abs/2610.28763) - Zhong et al., NeurIPS 2026 Datasets & Benchmarks. Twenty long-horizon scientific-ML benchmarks across 11 domains for testing whether frontier agents can beat published best results, with analysis showing most gains came from ML engineering rather than research insight. [Code](https://github.com/maszhongming/agent4sci).
+- [REE: A Scientific Research Entrance Exam for AI Agents](https://arxiv.org/abs/2611.34646) - 2026. One hundred expert-reviewed, open-ended research problems across 23 domains, where agents have up to 12 hours to improve a starter solution and are scored on held-out test data against established expert solutions. [Code](https://github.com/TokenWave-AI/REE).
 
 ## Datasets for Scientific AI
 

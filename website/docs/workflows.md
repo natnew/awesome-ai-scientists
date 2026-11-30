@@ -139,6 +139,7 @@ Benchmarks, reproducibility checks, and result validation. Without these, "AI sc
 - **[ScienceQA](https://scienceqa.github.io/)** — Multimodal multiple-choice science benchmark with chain-of-thought explanations across grade-school science domains. *Tags: <code>lifecycle:evaluation</code> · <code>domain:cross-domain</code> · <code>type:benchmark,dataset</code>*
 - **[IdeaGene-Bench](https://visionxlab.github.io/IdeasHaveGenomes/)** — Benchmark for scientific lineage reasoning and lineage-grounded idea generation using Idea Genome objects and lineage traces. `lifecycle:evaluation,hypothesis-generation` `domain:cross-domain` `type:benchmark,dataset,paper`
 - **[Agent4Sci](https://arxiv.org/abs/2610.28763)** — Twenty long-horizon scientific-ML benchmarks across 11 domains that test whether frontier agents beat published best results; most reported gains came from ML engineering rather than research insight. `lifecycle:evaluation` `domain:cross-domain` `type:benchmark,paper`
+- **[REE: A Scientific Research Entrance Exam for AI Agents](https://arxiv.org/abs/2611.34646)** — Benchmark of 100 expert-reviewed, open-ended research problems across 23 domains. Agents get up to 12 hours to improve a starter solution and are graded automatically on held-out test data against established expert solutions. *Tags: <code>lifecycle:evaluation</code> · <code>domain:cross-domain</code> · <code>type:benchmark,dataset,paper</code>*
 
 ### Scientific communication {#scientific-communication}
 
