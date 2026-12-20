@@ -245,6 +245,7 @@ Dual-use concerns, hallucination, reproducibility, epistemic integrity, and gove
 - [SecureDNA](https://securedna.org/) - DNA synthesis screening to reduce biosecurity risks.
 - [Guardrails AI](https://github.com/guardrails-ai/guardrails) - Validation and control tooling for LLM outputs.
 - [FactScore](https://github.com/shmsw25/FActScore) - Fine-grained fact verification for model outputs.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Domain: Drug Discovery & Chemistry
 
